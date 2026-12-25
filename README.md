@@ -11,7 +11,7 @@ The bird version of [Wild Where](https://emilygousmett.github.io/wild-where/). N
 | Medium | 6 birds | Several countries, and any of them counts | Distance, colour and arrow |
 | Hard | 9 birds | One place only | Distance and colour |
 
-There are 32 birds, a new daily puzzle for each level, and random puzzles any time. Progress saves in the player's own browser. Photos need an internet connection.
+There are 60 birds (44 Medium and 16 Hard), a new daily puzzle for each level, and random puzzles any time. Progress saves in the player's own browser. Photos need an internet connection.
 
 Plain HTML, CSS and JavaScript, with no build step. Birds, clues, facts and photo credits are in `content.js`.
 

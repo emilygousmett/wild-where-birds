@@ -45,7 +45,7 @@ function daily(l, n) { // a new shuffled order each time every bird has had a tu
   for (var i = p.length - 1; i > 0; i--) { seed = (seed * 48271) % 2147483647; var j = seed % (i + 1), t = p[i]; p[i] = p[j]; p[j] = t; }
   return p[n % p.length];
 }
-function low(n) { return /^(Atlantic|Andean|African|Steller|Gouldian)/.test(n) ? n : n.toLowerCase(); }
+function low(n) { return /^(Atlantic|Andean|African|Steller|Gouldian|Humboldt|Inca|Victoria|Himalayan)/.test(n) ? n : n.toLowerCase(); }
 function bird() { return A.find(function (a) { return a.id === G.id; }); }
 function clues(a) { var c = a.clues.slice(), where = "It lives in this part of the world: " + a.cont + "."; if (a.level === "hard") c.push(where); else c.splice(3, 0, where); return c; }
 function km(a, b) { var r = Math.PI / 180, x = Math.sin((b[0] - a[0]) * r / 2), y = Math.sin((b[1] - a[1]) * r / 2); return 12742 * Math.asin(Math.sqrt(x * x + Math.cos(a[0] * r) * Math.cos(b[0] * r) * y * y)); }
